@@ -3,15 +3,19 @@
 
 Filmes filmes[TOTALFILMES] =
 {
-    {1, "Vingadores DoomsDay" , "18:30", 35}
+    {1, "Vingadores DoomsDay", "18:30", 35},
+    {2, "Duna 3", "21:30", 35},
+    {3, "Robert Renan", "12:30", 25}
 };
 
 int consultar(void)
 {
     int opfilme = 0;
-    char filme2[100] = "2 - Duna 3\t\t21:30\tR$ 35" , filme3[100] = "3 - Robert Renan\t12:30\tR$ 25";
-    printf("================FILMES================\n%i %s %s %f\n%s\n%s\n================FILMES================" , filmes[0].id,filmes[0].titulo,filmes[0].hora,filmes[0].preço, filme2, filme3 );
+    printf("================FILMES================\n%i %s %s %.2f\n%i %s %s %.2f\n%i %s %s %.2f\n================FILMES================",
+           filmes[0].id, filmes[0].titulo, filmes[0].hora, filmes[0].preço,
+           filmes[1].id, filmes[1].titulo, filmes[1].hora, filmes[1].preço,
+           filmes[2].id, filmes[2].titulo, filmes[2].hora, filmes[2].preço);
     printf("\nEscolha Um Filme:");
-    scanf("%i" , &opfilme);
+    scanf("%i", &opfilme);
     return opfilme;
 }

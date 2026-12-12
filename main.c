@@ -3,6 +3,7 @@
 #include "menu.h"
 #include "consultafilme.h"
 /*gcc *.c -o bilheteria; .\bilheteria*/
+/*git status; git add .; git commit -m "descrição"; git push*/
 int main() {
 	setlocale(LC_ALL , "Portuguese");
     int opcao;
